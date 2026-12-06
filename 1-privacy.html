@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>سياسة الخصوصية — Money Tracker</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { margin: 0; padding: 1.25rem 1rem 4rem; background: #ffffff; color: #1b1b1b;
+         font-family: -apple-system, "Segoe UI", Roboto, "Noto Naskh Arabic", "Noto Sans Arabic", Arial, sans-serif;
+         font-size: 17px; line-height: 1.85; }
+  .wrap { max-width: 720px; margin: 0 auto; }
+  nav { display: flex; gap: .5rem; justify-content: center; margin: 0 0 1.5rem; flex-wrap: wrap; }
+  nav a { text-decoration: none; border: 1px solid #c9c9c9; border-radius: 999px; padding: .35rem .9rem;
+           color: #1b1b1b; font-size: 15px; }
+  nav a:hover { background: #f2f2f2; }
+  h1 { font-size: 1.4rem; line-height: 1.5; margin: 0 0 1rem; }
+  h2 { font-size: 1.25rem; line-height: 1.5; margin: 0 0 1rem; padding-top: 2rem; border-top: 1px solid #e2e2e2; }
+  p { margin: 0 0 .85rem; }
+  section.en { direction: ltr; text-align: left; margin-top: 2.5rem; }
+  section.en h1 { font-size: 1.25rem; padding-top: 2rem; border-top: 1px solid #e2e2e2; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #121212; color: #ececec; }
+    nav a { border-color: #3d3d3d; color: #ececec; }
+    nav a:hover { background: #232323; }
+    section.en h1 { border-top-color: #2c2c2c; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><a href="#ar">العربية</a><a href="#en">English</a><a href="terms.html">الشروط والأحكام</a><a href="terms.html#en" lang="en" dir="ltr">Terms</a></nav>
+
+<section id="ar" lang="ar" dir="rtl">
+<h1>سياسة الخصوصية — Money Tracker</h1>
+<p>آخر تحديث: ٦ ديسمبر ٢٠٢٦</p>
+<p><strong>١. يعمل التطبيق على جهازك</strong><br>تُخزَّن كل بياناتك (الحسابات، والعمليات، والخطة، والأهداف، والأمانات، والإعدادات) على جهازك وحده، في قاعدة بيانات مشفّرة. وليس للتطبيق صلاحية إنترنت إلا من أجل ميزة واحدة اختيارية هي المساعدة بالذكاء الاصطناعي (البند ٩)، وهي مقفولة من الأول ولا يُرسَل منها شيء ما لم تفتحها بنفسك، ولا يحتوي على أي تحليلات أو إعلانات أو أدوات تتبّع، ولا تمر من خلاله أي مدفوعات في الوقت الحالي. وإذا تغيّر أي من ذلك، فسيُحدَّث التطبيق وهذه الصفحة قبل سريانه.</p>
+<p><strong>٢. رسائل البنك</strong><br>الغرض: تسجيل عملياتك تلقائيًا بدلًا من كتابتها بنفسك.<br>ما يُقرأ: الرسائل الواردة من المرسلين الذين سمحت بهم.<br>ما يُحتفظ به: المبلغ، والجهة، والتاريخ، ونوع العملية، والقسم، وبصمة رقمية للرسالة حتى لا تُسجَّل العملية نفسها مرتين. أما نص الرسالة نفسه فلا يُحتفظ به.<br>أين: على جهازك وحده، داخل قاعدة البيانات المشفّرة.<br>مع من يُشارَك: لا أحد. لا مشاركة ولا بيع ولا رفع إلى أي مكان.<br>كيف توقفه: الإعدادات ← الرسائل ← إيقاف قراءة الرسائل، أو بسحب الصلاحية من إعدادات أندرويد.</p>
+<p><strong>٣. بيانات تكتبها بنفسك</strong><br>الاسم (اختياري)، وأسماء الحسابات وأرصدتها، والعمليات، والبنود الثابتة، والتوزيعات، والأهداف، والأمانات، والأشخاص. جميعها على جهازك، وتُستخدم لعرض أرقامك وحساباتك فقط.</p>
+<p><strong>٤. الأمان</strong><br>قاعدة البيانات مشفّرة. ويُخزَّن رمز الدخول (PIN) وجواب سؤال الأمان على صورة بصمة مشفّرة (Hash) مع ملح (Salt)، لا كنص مقروء. ويُعرض رمز الاسترجاع مرة واحدة وقت الإعداد. ولا يوجد نظام آمن بشكل مطلق، فاحرص على النسخ الاحتياطي وعلى ألا يعرف أحد رمز الدخول.</p>
+<p><strong>٥. النسخ الاحتياطي</strong><br>أنت من ينشئ النسخة بنفسك من الإعدادات ← الأمان والبيانات ← البيانات، وتُحفظ في المكان الذي تختاره. ولا يرفع التطبيق نسخة إلى أي مكان من تلقاء نفسه. وللنسخة وضعان: إذا وضعت كلمة سر، فالملف يُشفَّر بمفتاح يُشتق من كلمتك بـ PBKDF2 ثم يُشفَّر بـ AES-256-GCM، ولا يمكن قراءته من غير كلمة السر، ولا توجد طريقة لاسترجاع كلمة السر إذا ضاعت. وإذا تركت كلمة السر فارغة، فالملف يُحفظ نصًا عاديًا (JSON) يمكن لأي برنامج أن يفتحه ويقرأه، وقد يحتوي على بياناتك المالية كاملة. فاحفظ الملف في مكان آمن، والأفضل أن تضع عليه كلمة سر.<br>ولا يستخدم التطبيق النسخ الاحتياطي التلقائي لأندرويد: لا يرفع بياناتك إلى Google، ولا تنتقل بياناتك مع جهاز جديد عن طريق النظام.</p>
+<p><strong>٦. مدة الاحتفاظ والمسح</strong><br>تبقى البيانات على جهازك إلى أن تمسحها. ومسح كل البيانات من الإعدادات يمحو كل شيء، ويحفظ التطبيق نسخة أمان قبل المسح يمكنك الرجوع إليها أو مسحها بنفسك من نفس الشاشة. وإزالة التطبيق تمحو بياناته من الجهاز ما لم تكن قد أنشأت نسخة احتياطية بنفسك.</p>
+<p><strong>٧. الأطفال</strong><br>التطبيق غير موجّه لمن هم دون الثامنة عشرة.</p>
+<p><strong>٨. حقوقك</strong><br>لك الحق في الاطلاع على بياناتك، وتصحيحها، ومسحها، وسحب موافقتك على قراءة الرسائل في أي وقت، وتقييد المعالجة. وكل ذلك متاح من داخل التطبيق مباشرة: الإعدادات ← الأمان والبيانات ← البيانات (تصدير نسخة كاملة، أو مسح كل البيانات)، والإعدادات ← الرسايل (إيقاف قراءة الرسائل).<br>وهذه الحقوق مقرَّرة لك في قانون حماية البيانات الشخصية رقم ١٥١ لسنة ٢٠٢٠ ولائحته التنفيذية رقم ٨١٦ لسنة ٢٠٢٥. وبما أن بياناتك محفوظة على جهازك وحده، ولا يصل إليها المطوّر ولا يعالجها على أي خادم، فإنك تمارس هذه الحقوق من جهازك مباشرة. وإذا كان لديك سؤال عن بياناتك أو اعتراض على معالجتها، فتواصل معنا على البريد المكتوب في نهاية هذه السياسة.</p>
+<p><strong>٩. المساعدة بالذكاء الاصطناعي (اختيارية، ومقفولة من الأول)</strong><br>الغرض: فهم رسالة بنك لم يستطع التطبيق قراءتها.<br>متى: فقط عندما تفتح الميزة وتوافق على هذه الصفحة، ثم تطلب المساعدة من رسالة معيّنة.<br>ما يُرسَل: الجملة بعد تمويهها، فكل مبلغ يتحول إلى علامة ([A1]، [A2]…)، وتُحذف أرقام الحسابات والكروت واللينكات واسمك. ويُرسَل معها أسماء حساباتك وأسماء الأقسام لتكون ضمن الخيارات.<br>ما لا يُرسَل أبدًا: المبالغ، وأرقام الحسابات، وأرصدتك، وعملياتك، والأشخاص، والنسخة الاحتياطية.<br>إلى أين: إلى مزوّد خدمة ذكاء اصطناعي خارجي، عبر خادم المطوّر، بدون حساب مستخدم، ولا يُخزَّن نص الجملة على الخادم.<br>ما يعود: نوع العملية، والقسم، والحساب فقط. والمبلغ يضعه التطبيق من الرقم الذي كتبته أنت.<br>الحدود: عدد مرات محدود كل يوم، ورمز خاص بكل تثبيت يمكن إيقافه من جهة الخادم.<br>الإيقاف: الإعدادات ← الرسايل ← الذكاء الاصطناعي، والإيقاف يمنع أي إرسال في اللحظة نفسها. وإذا لم تفتحها، لا يُرسَل أي شيء إطلاقًا.</p>
+<p><strong>١٠. التغييرات</strong><br>إذا حدث تغيير جوهري، فسيظهر في التطبيق وفي صفحة السياسة قبل سريانه.</p>
+<p><strong>١١. التواصل</strong><br>لأي سؤال عن الخصوصية: Yousab.s.mounir@gmail.com<br>المطوّر: Yousab Serag Mounir</p>
+</section>
+
+<section id="en" class="en" lang="en" dir="ltr">
+<h1>Privacy Policy — Money Tracker</h1>
+<p>Last updated: 6 December 2026</p>
+<p><strong>1. The app runs on your device</strong><br>All your data (accounts, transactions, the monthly plan, goals, held money, and settings) is stored on your device alone, in an encrypted database. The app has no internet permission except for one optional feature, the AI help (section 9), which is off from the first install and sends nothing unless you turn it on. It contains no analytics, no ads and no tracking tools, and no payments pass through it at present. If any of this changes, the app and this page will be updated before the change takes effect.</p>
+<p><strong>2. Bank messages</strong><br>Purpose: to record your transactions automatically instead of you writing them yourself.<br>What is read: incoming messages from the senders you have allowed.<br>What is kept: the amount, the merchant or sender, the date, the transaction type, the category, and a digital fingerprint (hash) of the message so that the same transaction is not recorded twice. The text of the message itself is not kept.<br>Where: on your device alone, inside the encrypted database.<br>Who it is shared with: no one. No sharing, no selling, and no upload anywhere.<br>How to stop it: Settings → Messages → stop reading messages, or withdraw the permission from Android settings.</p>
+<p><strong>3. Data you type yourself</strong><br>Your name (optional), account names and balances, transactions, fixed items, allocations, goals, held money and people. All of it stays on your device and is used only to show your numbers and balances.</p>
+<p><strong>4. Security</strong><br>The database is encrypted. The PIN and the answer to the security question are stored as a hash with a salt, not as readable text. The recovery code is shown once during setup. No system is absolutely secure, so keep a backup and make sure nobody knows your PIN.</p>
+<p><strong>5. Backup</strong><br>You create the backup yourself from Settings → Security and data → Data, and it is saved where you choose. The app never uploads a copy anywhere on its own. The file comes in one of two forms: if you set a password, the file is encrypted with a key derived from your password with PBKDF2 and sealed with AES-256-GCM, so it cannot be read without the password, and there is no way to recover the password if it is lost. If you leave the password empty, the file is saved as plain JSON that any program can open and read, and it may contain your financial data in full. Keep the file somewhere safe, and it is better to put a password on it.<br>The app does not use the Android automatic backup: it never uploads your data to Google, and your data does not move to a new phone through the system.</p>
+<p><strong>6. Retention and deletion</strong><br>Your data stays on your device until you delete it. Deleting all data from Settings erases everything, and the app saves a safety copy before erasing that you can go back to or erase yourself from the same screen. Removing the app erases its data from the device unless you have made a backup yourself.</p>
+<p><strong>7. Children</strong><br>The app is not intended for anyone under eighteen.</p>
+<p><strong>8. Your rights</strong><br>You have the right to see your data, to correct it, to erase it, to withdraw your consent to the reading of messages at any time, and to restrict processing. All of that is available inside the app: Settings → Security and data → Data (export a full copy, or erase all data), and Settings → Messages (stop reading the messages).<br>These rights are granted to you by the Personal Data Protection Law No. 151 of 2020 and its Executive Regulations No. 816 of 2025. Since your data is stored on your device alone, and the developer neither reaches it nor processes it on any server, you exercise these rights directly from your device. If you have a question about your data or an objection to its processing, contact us at the address at the end of this policy.</p>
+<p><strong>9. AI help (optional, off by default)</strong><br>Purpose: to understand a bank message the app could not read.<br>When: only after you turn the feature on and agree to this page, and then ask for help with a particular message.<br>What is sent: the sentence after masking, so every amount becomes a marker ([A1], [A2]…), and account and card numbers, links and your name are removed. Your account names and category names are sent with it, so that they are among the options.<br>What is never sent: amounts, account numbers, your balances, your transactions, people, and the backup.<br>Where: to an external AI service provider, through the developer&#x27;s server, with no user account, and the sentence text is not stored on the server.<br>What comes back: the transaction type, the category and the account only. The app puts the amount in from the number you typed.<br>Limits: a limited number of calls each day, and a token for each install that can be stopped from the server.<br>How to stop it: Settings → Messages → AI, and turning it off prevents any send at that moment. If you never turn it on, nothing is sent at all.</p>
+<p><strong>10. Changes</strong><br>If a material change happens, it will appear in the app and on the policy page before it takes effect.</p>
+<p><strong>11. Contact</strong><br>For any question about privacy: Yousab.s.mounir@gmail.com<br>Developer: Yousab Serag Mounir</p>
+</section>
+</div>
+</body>
+</html>
